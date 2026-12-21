@@ -3,6 +3,8 @@ updates:
   # Rust crates (Cargo.toml / Cargo.lock): minor and patch updates in one PR
   - package-ecosystem: cargo
     directory: /
+    assignees:
+      - "glandais"
     schedule:
       interval: weekly
     groups:
@@ -12,12 +14,16 @@ updates:
   # Base images of the Dockerfile (rust build image, distroless runtime)
   - package-ecosystem: docker
     directory: /
+    assignees:
+      - "glandais"
     schedule:
       interval: weekly
 
   # Actions used by .github/workflows
   - package-ecosystem: github-actions
     directory: /
+    assignees:
+      - "glandais"
     schedule:
       interval: weekly
     groups:
